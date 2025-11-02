@@ -1,0 +1,5 @@
+Subject: Password Expiry Alert
+
+Dear Employee,
+
+Your password will expire soon. Click here to reset: [fake-link]
